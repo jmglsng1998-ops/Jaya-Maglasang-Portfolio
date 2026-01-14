@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaya Maglasang | Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #2c3e50; color: #fff; padding: 20px; text-align: center; }
+    nav { background: #34495e; padding: 10px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; }
+    section { padding: 20px; }
+    h2 { color: #2c3e50; }
+    footer { background: #2c3e50; color: #fff; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jaya Maglasang</h1>
+    <p>Licensed Professional Teacher | Industrial Technology (Welding & Fabrication)</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Magna Cum Laude graduate in Industrial Technology (Welding and Fabrication) and a fresh LPT passer majoring in Industrial Arts. As an alumna of CTU Main Campus, I am passionate about teaching, technical mastery, and sharing my knowledge with students and clients alike.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul>
+      <li>Customer Service Associate at Gymshark – handled global client emails with empathy and professionalism.</li>
+      <li>Top performer in Accenture TechIskwela training – recognized for technical troubleshooting and teamwork.</li>
+      <li>Hands-on field experience in welding and fabrication, applying industry standards and safety practices.</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Technical troubleshooting and welding operations</li>
+      <li>Professional communication and customer service</li>
+      <li>Digital documentation and video editing</li>
+      <li>Reviewer creation and academic reflection</li>
+      <li>Entrepreneurial branding and product positioning</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: mglsngjaya98@gmail.com | jmglsng.1998@gmail.com</p>
+    <p>Location: Cebu, Philippines</p>
+    <p>LinkedIn: <a href="https://linkedin.com" target="_blank">Your LinkedIn Profile</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Jaya Maglasang | Portfolio Website</p>
+  </footer>
+</body>
+</html>
